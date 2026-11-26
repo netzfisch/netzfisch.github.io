@@ -77,5 +77,5 @@ skill; this file only defines the format.
 
 ## Commits
 
-One post per commit, message `post(<category>): <short title>` in lowercase
-imperative mood, 50 characters or fewer. Cheat sheet edits use `static: ...`.
+One post per commit, message `post(<category>): <short title>`. Cheat sheet
+edits use `static: ...`.

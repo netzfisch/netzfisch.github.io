@@ -66,7 +66,7 @@ colon, and the body starts on the line after the closing `---`:
 - Gists embed with `{% gist user/id %}` (plugin `jekyll-gist`); prefer inline
   code blocks for new posts so the content stays in the repo.
 
-Voice and structure of a post are the job of the `private-blog-post-writer`
+Voice and structure of a post are the job of the `private-post`
 skill; this file only defines the format.
 
 ## Checks before committing a post

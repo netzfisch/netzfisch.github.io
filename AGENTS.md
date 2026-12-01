@@ -71,7 +71,8 @@ skill; this file only defines the format.
 
 ## Checks before committing a post
 
-    $ bundle exec jekyll build 2>&1 | grep -i -E 'error|warn' ; true
+    $ bundle exec jekyll build 2>&1 | grep -i -E 'error|warn|no version' ; true
+    $ find _site -name '<slug>.html'    # expect one hit, else the build did not run
     $ head -6 _posts/<file>.md          # four keys, aligned, layout: post
     $ grep -c '```' _posts/<file>.md    # expect 0
 

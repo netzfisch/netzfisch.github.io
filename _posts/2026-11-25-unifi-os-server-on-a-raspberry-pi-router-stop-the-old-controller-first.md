@@ -42,7 +42,7 @@ download, snapshots. The access points keep serving WiFi without a controller.
 ### Prepare while the old one runs
 
     $ df -h /home                 # installer wants 15 GB there
-    $ docker tag "$(docker inspect unifi --format '{{.Image}}')" ryansch/unifi-rpi:rollback
+    $ docker tag "$(docker inspect unifi --format '{% raw %}{{.Image}}{% endraw %}')" ryansch/unifi-rpi:rollback
     $ sudo iptables -S > iptables.before && sudo iptables -t nat -S >> iptables.before
     $ sudo ss -tulpnH | awk '{print $1, $5}' | sort -u > ports.before
     $ apt-get install -s podman slirp4netns | grep upgraded
